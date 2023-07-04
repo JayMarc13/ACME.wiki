@@ -1,4 +1,7 @@
-# Angular 
+# Angular  
+
+## ¿Que es angular? 
+
 
 Sitio Web : https://angular.io/guide/setup-local 
 
@@ -26,15 +29,15 @@ Deberia salir algo como esto :
 
 ![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.acontracorrientech.com%2Fwp-content%2Fuploads%2F2020%2F01%2FblogPostPic-2.png&f=1&nofb=1&ipt=db7159b29e97bb066f7e7fc98e0391dc8794590fcb2af307c014b6ba2a989510&ipo=images) 
 
->  La letra **g** es de generate
->  La letra **c** es de components
->  La letra **s** es de service
+
 
 * Crear un componente -----> ng g c "Ruta y nombre del componente"
 
 * Crear un servicio -----> ng g s "Ruta y nombre del servicio" 
 
-
+>  La letra **g** es de generate
+>  La letra **c** es de components
+>  La letra **s** es de service
 
 
 
