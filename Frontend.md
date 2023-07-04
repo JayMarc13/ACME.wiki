@@ -55,3 +55,10 @@ La base de Angular es modificar estos archivos para que el sitio web se vea y co
 ## Angular Material
 
 
+
+
+## Instalaciones necesarias
+npm install ngx-toastr --save
+npm install @angular/animations --save
+
+
