@@ -32,8 +32,6 @@ https://www.youtube.com/watch?v=CdE6rVfPJ9I
 
 ## Microsoft.EntityFrameworkCore.Tools
 ## Microsoft.EntityFrameworkCore.SQLServer
-
-***
 ## Microsoft.Data.SqlClient
 
 # [Identity.ASP.NET](https://learn.microsoft.com/es-es/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio) 
