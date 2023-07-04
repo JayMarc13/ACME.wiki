@@ -1,4 +1,4 @@
-# Angular  
+# [Angular](https://angular.io/guide/setup-local ) 
 
 ## ¿Que es angular? 
 Angular es una plataforma de desarrollo, construida sobre TypeScript. Como plataforma, Angular incluye: 
@@ -7,8 +7,6 @@ Angular es una plataforma de desarrollo, construida sobre TypeScript. Como plata
 * Un conjunto de herramientas de desarrollo para ayudarle a desarrollar, compilar, probar y actualizar su código 
 
 Con Angular, está aprovechando una plataforma que puede escalar desde proyectos de un solo desarrollador hasta aplicaciones de nivel empresarial. Angular está diseñado para hacer que la actualización sea lo más sencilla posible, así que aproveche los últimos desarrollos con el mínimo esfuerzo. Lo mejor de todo es que el ecosistema Angular consta de un grupo diverso de más de 1,7 millones de desarrolladores, autores de bibliotecas y creadores de contenido.
-
-Sitio Web : https://angular.io/guide/setup-local 
 
 ## Pre-Requisitos
 ### Para usar el Framework necesitaras conocer un mínimo lo siguiente : 
