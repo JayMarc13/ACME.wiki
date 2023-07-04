@@ -43,6 +43,9 @@ Deberia salir algo como esto :
 >  La letra **c** es de components
 >  La letra **s** es de service
 
+## Frameworks necesarios para ejecutar un proyecto de Angular 
+* npm install ngx-toastr --save
+* npm install @angular/animations --save
 
 ## ¿Cómo funciona?
 Angular funciona mediante la creación, gestión y modificación de componentes y es lo que nos interesa en este proyecto 
@@ -56,7 +59,6 @@ La base de Angular es modificar estos archivos para que el sitio web se vea y co
 
 
 ## Instalaciones necesarias
-npm install ngx-toastr --save
-npm install @angular/animations --save
+
 
 
