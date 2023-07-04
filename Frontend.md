@@ -20,7 +20,11 @@ npm install -g @angular/cli
 
 * Crear un nuevo proyecto -----> ng new "nombre-proyecto"
 
-* Iniciar -----> ng serve --o (o viene de Open)
+* Iniciar -----> ng serve --o (o viene de Open) 
+
+Deberia salir algo como esto : 
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.acontracorrientech.com%2Fwp-content%2Fuploads%2F2020%2F01%2FblogPostPic-2.png&f=1&nofb=1&ipt=db7159b29e97bb066f7e7fc98e0391dc8794590fcb2af307c014b6ba2a989510&ipo=images) 
 
 >  La letra **g** es de generate
 >  La letra **c** es de components
