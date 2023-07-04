@@ -50,4 +50,6 @@ Deberia salir algo como esto :
 Angular funciona mediante la creación, gestión y modificación de componentes y es lo que nos interesa en este proyecto 
 Cuando abrimos la carpeta de nuestro proyecto de angular podemos observar que nuestro indext.html no concuerda con lo que vemos en el código, esto se debe a que lo que carga el html es un componente "app-root" por default si no hemos cambiado nada que se encuentra dentro de la carpeta app 
 
+La base de Angular es modificar estos archivos para que el sitio web se vea y comporte como yo quiera 
+
 
