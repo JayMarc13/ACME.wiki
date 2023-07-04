@@ -36,3 +36,5 @@ https://www.youtube.com/watch?v=CdE6rVfPJ9I
 ***
 # Microsoft.Data.SqlClient
 
+# PA LUEGO 
+https://www.youtube.com/results?search_query=Reigistration+app+with+angular+and+Entity+framework+core+and+identity+ 
