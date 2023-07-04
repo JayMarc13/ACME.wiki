@@ -30,11 +30,11 @@ O tambien puedes ejecutar desde la consola de comandos del Visual Estudio  el si
 
 https://www.youtube.com/watch?v=CdE6rVfPJ9I 
 
-# Microsoft.EntityFrameworkCore.Tools
-# Microsoft.EntityFrameworkCore.SQLServer
+## Microsoft.EntityFrameworkCore.Tools
+## Microsoft.EntityFrameworkCore.SQLServer
 
 ***
-# Microsoft.Data.SqlClient
+## Microsoft.Data.SqlClient
 
 # PA LUEGO 
 https://www.youtube.com/results?search_query=Reigistration+app+with+angular+and+Entity+framework+core+and+identity+ 
