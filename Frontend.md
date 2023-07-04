@@ -28,7 +28,8 @@ npm install -g @angular/cli
 
 * Crear un nuevo proyecto -----> ng new "nombre-proyecto"
 
-* Iniciar -----> ng serve --o (o viene de Open) 
+* Iniciar -----> ng serve --o (o viene de Open)  
+Si quieres detener el servidor simplemente usa Control + C en la Consola donde lo iniciaste
 
 Deberia salir algo como esto : 
 
