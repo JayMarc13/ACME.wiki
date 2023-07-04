@@ -9,7 +9,7 @@ Sitio Web : https://angular.io/guide/setup-local
 * [CSS](https://developer.mozilla.org/docs/Learn/CSS/First_steps) 
 ### Para poder Usarlo en Local necesitaras lo siguiente 
 * [Node.js](https://nodejs.org/en/download)
-* [npm.package.manager](https://www.npmjs.com/package/npm)
+* [npm.package.manager](https://www.npmjs.com/package/npm)  (Aunque con instalar el Node.js ya se te instalara el npm)
 
 ## Instalación de Angular CLI
 Es tan sencillo como ejecutar el siguiente comando en nuestra terminal 
