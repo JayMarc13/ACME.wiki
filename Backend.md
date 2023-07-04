@@ -36,5 +36,8 @@ https://www.youtube.com/watch?v=CdE6rVfPJ9I
 ***
 ## Microsoft.Data.SqlClient
 
+# [Identity.ASP.NET](https://learn.microsoft.com/es-es/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio)
+
+
 # PA LUEGO 
 https://www.youtube.com/results?search_query=Reigistration+app+with+angular+and+Entity+framework+core+and+identity+ 
