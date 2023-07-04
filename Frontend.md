@@ -1,13 +1,36 @@
-**Crear un nuevo proyecto** -----> ng new "nombre-proyecto"
+# Angular 
 
-**Iniciar** -----> ng serve --o
+Sitio Web : https://angular.io/guide/setup-local 
 
-La letra **g** es de generate
-La letra **c** es de components
-La letra **s** es de service
+## Pre-Requisitos
+### Para usar el Framework necesitaras conocer un mínimo lo siguiente : 
+* [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+* [HTML](https://developer.mozilla.org/docs/Learn/HTML/Introduction_to_HTML)
+* [CSS](https://developer.mozilla.org/docs/Learn/CSS/First_steps) 
+### Para poder Usarlo en Local necesitaras lo siguiente 
+* [Node.js](https://nodejs.org/en/download)
+* [npm.package.manager](https://www.npmjs.com/package/npm)
 
-**Crear un componente** -----> ng g c "Ruta y nombre del componente"
+## Instalación de Angular CLI
+Es tan sencillo como ejecutar el siguiente comando en nuestra terminal 
+npm install -g @angular/cli
 
-**Crear un servicio** -----> ng g s "Ruta y nombre del servicio" 
+
+## Crear y Modificar Proyectos 
+
+* Crear un nuevo proyecto -----> ng new "nombre-proyecto"
+
+* Iniciar -----> ng serve --o
+
+>  La letra **g** es de generate
+>  La letra **c** es de components
+>  La letra **s** es de service
+
+* Crear un componente -----> ng g c "Ruta y nombre del componente"
+
+* Crear un servicio -----> ng g s "Ruta y nombre del servicio" 
+
+
+
 
 
