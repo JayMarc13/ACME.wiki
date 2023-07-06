@@ -47,6 +47,9 @@ Deberia salir algo como esto :
 * npm install ngx-toastr --save
 * npm install @angular/animations --save
 
+## Frameworks necesarios para ejecutar un proyecto de Angular importado de GitHub
+* npm i -D @angular-devkit/build-angular
+
 ## ¿Cómo funciona?
 Angular funciona mediante la creación, gestión y modificación de componentes y es lo que nos interesa en este proyecto 
 Cuando abrimos la carpeta de nuestro proyecto de angular podemos observar que nuestro indext.html no concuerda con lo que vemos en el código, esto se debe a que lo que carga el html es un componente "app-root" por default si no hemos cambiado nada que se encuentra dentro de la carpeta app 
