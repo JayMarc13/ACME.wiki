@@ -1,8 +1,8 @@
-# APLICACIÓN WEB ACMEET
+# Aplicación web ACMEET
 
 ACMEET es una aplicación web que tiene como función principal gestionar reservas de sala de la empresa ACME. 
 
-## FUNCIONALIDADES
+## Funcionalidades
 
 La aplicación ACMEET tiene como principal funciones:
 
@@ -18,7 +18,9 @@ La aplicación ACMEET tiene como principal funciones:
 
 * Ver las reservas programadas para un país concreto. 
 
-## INFORMACION DE ACME
+## Información de ACME
+
+### Delegaciones
 
 La empresa ACME cuenta con 10 delegaciones en diferentes países, con las siguientes ciudades en cada país:
 
@@ -41,3 +43,43 @@ La empresa ACME cuenta con 10 delegaciones en diferentes países, con las siguie
 * Canadá: Toronto, Vancouver 
 
 * México: Ciudad de México 
+
+### Salas
+
+A continuación, se presenta una relación de las ciudades y sus oficinas asociadas a la empresa ACME, junto con los nombres de las salas de reuniones: 
+
+Nueva York, Estados Unidos: 
+
+Oficina: ACME NYC  
+
+Salas de reuniones:  
+
+Sala Empire 
+
+Sala Central Park 
+
+Sala Hudson 
+
+Sala Liberty 
+
+Sala Times Square 
+
+Londres, Reino Unido: 
+
+Oficina: ACME London  
+
+Salas de reuniones:  
+
+Sala Thames 
+
+Sala Buckingham 
+
+Sala Hyde 
+
+Sala Tower 
+
+Sala Westminster 
+
+París, Francia: 
+
+Oficina: ACME Paris  
