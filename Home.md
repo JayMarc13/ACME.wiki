@@ -48,7 +48,7 @@ La empresa ACME cuenta con 10 delegaciones en diferentes países, con las siguie
 
 A continuación, se presenta una relación de las ciudades y sus oficinas asociadas a la empresa ACME, junto con los nombres de las salas de reuniones: 
 
-*** Nueva York, Estados Unidos: **
+**Nueva York, Estados Unidos: **
 
 Oficina: ACME NYC  
 
