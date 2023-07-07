@@ -48,23 +48,23 @@ La empresa ACME cuenta con 10 delegaciones en diferentes países, con las siguie
 
 A continuación, se presenta una relación de las ciudades y sus oficinas asociadas a la empresa ACME, junto con los nombres de las salas de reuniones: 
 
-Nueva York, Estados Unidos: 
+*** Nueva York, Estados Unidos: **
 
 Oficina: ACME NYC  
 
 Salas de reuniones:  
 
-Sala Empire 
+* Sala Empire 
 
-Sala Central Park 
+* Sala Central Park 
 
-Sala Hudson 
+* Sala Hudson 
 
-Sala Liberty 
+* Sala Liberty 
 
-Sala Times Square 
+* Sala Times Square 
 
-Londres, Reino Unido: 
+*******Londres, Reino Unido: **
 
 Oficina: ACME London  
 
@@ -80,6 +80,6 @@ Sala Tower
 
 Sala Westminster 
 
-París, Francia: 
+*** París, Francia: **
 
 Oficina: ACME Paris  
