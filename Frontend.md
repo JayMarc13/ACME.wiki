@@ -48,6 +48,8 @@ Deberia salir algo como esto :
 * npm install --save @angular/material @angular/cdk
 * npm install @angular/animations --save
 * ng add @angular/material
+* ng add @ng-bootstrap/ng-bootstrap
+* ng add @fortawesome/angular-fontawesome@
 
 ## Frameworks necesarios para ejecutar un proyecto de Angular importado de GitHub
 * npm i -D @angular-devkit/build-angular
