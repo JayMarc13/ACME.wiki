@@ -45,7 +45,9 @@ Deberia salir algo como esto :
 
 ## Frameworks necesarios para ejecutar un proyecto de Angular 
 * npm install ngx-toastr --save
+* npm install --save @angular/material @angular/cdk
 * npm install @angular/animations --save
+* ng add @angular/material
 
 ## Frameworks necesarios para ejecutar un proyecto de Angular importado de GitHub
 * npm i -D @angular-devkit/build-angular
