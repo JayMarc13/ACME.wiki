@@ -26,6 +26,7 @@ Reduce la cantidad de datos que se deben cargar inicialmente, resulta en tiempos
 ## Guía de referencia
 _Atributos, métodos y eventos comúnmente utilizados:_
 
+***
 **Atributos:**
 ***
 
@@ -55,7 +56,7 @@ _Intersection Observer API:_ proporciona una forma eficiente de observar cambios
 
 _IntersectionObserverEntry:_ Objeto que representa una entrada de intersección y contiene información sobre el elemento observado y su estado de intersección.
 
-Eventos del navegador:
+_Eventos del navegador:_
 - scroll: Se dispara cuando el usuario desplaza la página. Puede utilizarse para activar la carga perezosa al alcanzar ciertos puntos.
 
 - resize: Se dispara cuando cambia el tamaño de la ventana del navegador. Puede ser útil para volver a evaluar la visibilidad de los elementos.
