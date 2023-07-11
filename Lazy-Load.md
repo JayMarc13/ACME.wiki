@@ -1,6 +1,6 @@
 ## ¿ Que es ?
 Una técnica de optimización utilizada en desarrollo web, también conocido por carga perezosa o carga diferida.
-###  ¿Cómo funciona?
+##  ¿Cómo funciona?
 En lugar de cargar todos los elementos de una página de una vez, retrasa la carga de ciertos elemento, hasta que el usuario no los necesite.
 Reduce la cantidad de datos que se deben cargar inicialmente, resulta en tiempos de carga más rápidos y una mejor experiencia de usuario.
 
