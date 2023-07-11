@@ -27,7 +27,7 @@ Reduce la cantidad de datos que se deben cargar inicialmente, resulta en tiempos
 Atributos, métodos y eventos comúnmente utilizados
 
 **Atributos:**
-1.data-src: especificar la URL o ruta que se cargara perezosamente. 
+1.data-src: especificar la URL o ruta que se cargara perezosamente.
 EJ:`data-src="imagen.jpg`
 
 2.data-srcset: proporciona una lista de imágenes de diferentes tamaños para la carga perezosa según la resolución de pantalla.
@@ -52,5 +52,7 @@ IntersectionObserverEntry: Objeto que representa una entrada de intersección y 
 
 2. Eventos del navegador:
 scroll: Se dispara cuando el usuario desplaza la página. Puede utilizarse para activar la carga perezosa al alcanzar ciertos puntos.
+
 resize: Se dispara cuando cambia el tamaño de la ventana del navegador. Puede ser útil para volver a evaluar la visibilidad de los elementos.
+
 DOMContentLoaded: Se dispara cuando el documento HTML ha sido completamente cargado y analizado.
