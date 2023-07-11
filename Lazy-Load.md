@@ -24,35 +24,40 @@ Reduce la cantidad de datos que se deben cargar inicialmente, resulta en tiempos
 > Manejo de errores de carga
 
 ## Guía de referencia
-Atributos, métodos y eventos comúnmente utilizados
+_Atributos, métodos y eventos comúnmente utilizados:_
 
 **Atributos:**
+***
+
 1.data-src: especificar la URL o ruta que se cargara perezosamente.
-EJ:`data-src="imagen.jpg`
+>  Ej: `data-src="imagen.jpg`
 
 2.data-srcset: proporciona una lista de imágenes de diferentes tamaños para la carga perezosa según la resolución de pantalla.
-EJ:`data-srcset="imagen_small.jpg 320w, imagen_medium.jpg 640w, imagen_large.jpg 1024w"`
+>  Ej: `data-srcset="imagen_small.jpg 320w, imagen_medium.jpg 640w, imagen_large.jpg 1024w"`
 
 3.data-background-image: como fondo de un elemento, como un contenedor o una sección.
-EJ:`data-background-image="imagen.jpg`
+>  Ej: `data-background-image="imagen.jpg`
 
 4.data-placeholder: especificar una imagen en miniatura o un ícono de carga como marcador de posición hasta que se cargue la imagen final.
-EJ:`data-placeholder="placeholder.jpg`
+>  Ej: `data-placeholder="placeholder.jpg`
 
+***
 **Métodos y eventos:**
-1. Intersection Observer API: proporciona una forma eficiente de observar cambios en la intersección de un elemento con el área visible del navegador. Algunos métodos y eventos relacionados son:
+***
 
-new IntersectionObserver(callback, options): Crea una nueva instancia del observador de intersección, callback es la función que se ejecuta cuando ocurre una intersección y alguna opción.
+_Intersection Observer API:_ proporciona una forma eficiente de observar cambios en la intersección de un elemento con el área visible del navegador. Algunos métodos y eventos relacionados son:
 
-observe(target): Agrega un elemento específico al observador para que se controle su intersección.
+- new IntersectionObserver(callback, options): Crea una nueva instancia del observador de intersección, callback es la función que se ejecuta cuando ocurre una intersección y alguna opción.
 
-unobserve(target): Deja de observar un elemento específico y deja de controlar su intersección.
+- observe(target): Agrega un elemento específico al observador para que se controle su intersección.
 
-IntersectionObserverEntry: Objeto que representa una entrada de intersección y contiene información sobre el elemento observado y su estado de intersección.
+- unobserve(target): Deja de observar un elemento específico y deja de controlar su intersección.
 
-2. Eventos del navegador:
-scroll: Se dispara cuando el usuario desplaza la página. Puede utilizarse para activar la carga perezosa al alcanzar ciertos puntos.
+_IntersectionObserverEntry:_ Objeto que representa una entrada de intersección y contiene información sobre el elemento observado y su estado de intersección.
 
-resize: Se dispara cuando cambia el tamaño de la ventana del navegador. Puede ser útil para volver a evaluar la visibilidad de los elementos.
+Eventos del navegador:
+- scroll: Se dispara cuando el usuario desplaza la página. Puede utilizarse para activar la carga perezosa al alcanzar ciertos puntos.
 
-DOMContentLoaded: Se dispara cuando el documento HTML ha sido completamente cargado y analizado.
+- resize: Se dispara cuando cambia el tamaño de la ventana del navegador. Puede ser útil para volver a evaluar la visibilidad de los elementos.
+
+- DOMContentLoaded: Se dispara cuando el documento HTML ha sido completamente cargado y analizado.
