@@ -28,16 +28,16 @@ Atributos, métodos y eventos comúnmente utilizados
 
 **Atributos:**
 1.data-src: especificar la URL o ruta que se cargara perezosamente. 
--- EJ:`data-src="imagen.jpg`
+EJ:`data-src="imagen.jpg`
 
 2.data-srcset: proporciona una lista de imágenes de diferentes tamaños para la carga perezosa según la resolución de pantalla.
--- EJ:`data-srcset="imagen_small.jpg 320w, imagen_medium.jpg 640w, imagen_large.jpg 1024w"`
+EJ:`data-srcset="imagen_small.jpg 320w, imagen_medium.jpg 640w, imagen_large.jpg 1024w"`
 
-3.data-background-image: como fondo de un elemento, como un contenedor o una sección. 
--- EJ:`data-background-image="imagen.jpg`
+3.data-background-image: como fondo de un elemento, como un contenedor o una sección.
+EJ:`data-background-image="imagen.jpg`
 
 4.data-placeholder: especificar una imagen en miniatura o un ícono de carga como marcador de posición hasta que se cargue la imagen final.
--- EJ:`data-placeholder="placeholder.jpg`
+EJ:`data-placeholder="placeholder.jpg`
 
 **Métodos y eventos:**
 1. Intersection Observer API: proporciona una forma eficiente de observar cambios en la intersección de un elemento con el área visible del navegador. Algunos métodos y eventos relacionados son:
