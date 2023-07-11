@@ -5,11 +5,11 @@ En lugar de cargar todos los elementos de una página de una vez, retrasa la car
 Reduce la cantidad de datos que se deben cargar inicialmente, resulta en tiempos de carga más rápidos y una mejor experiencia de usuario.
 
 ## ¿ Cuando puede ser útil ?
-1.**Imágenes grandes o numerosas:** Si se tiene muchas imágenes o imágenes de alta resolución, solo se cargarán aquellas que son visibles en la ventana del navegador.
-2.**Vídeos incrustados:**  Son recursos pesados, solo se cargarán cuando el usuario los reproduzca o se acerque a la sección de la página que los contiene.
-3.**Scripts y widgets externos:** Si se utiliza scripts o widgets externos en tu sitio web, como integraciones de redes sociales o contenido dinámico, retrasará su carga hasta que el usuario los necesite o los visualice, reduciendo así el impacto en el rendimiento.
-4.**Contenido dinámico:** A medida que el usuario se desplaza por la página, como noticias o publicaciones en redes sociales
-5.**Elementos en páginas largas:** con mucho contenido,  a medida que el usuario se desplaza por la página.
+1. **Imágenes grandes o numerosas:** Si se tiene muchas imágenes o imágenes de alta resolución, solo se cargarán aquellas que son visibles en la ventana del navegador.
+1. **Vídeos incrustados:**  Son recursos pesados, solo se cargarán cuando el usuario los reproduzca o se acerque a la sección de la página que los contiene.
+1. **Scripts y widgets externos:** Si se utiliza scripts o widgets externos en tu sitio web, como integraciones de redes sociales o contenido dinámico, retrasará su carga hasta que el usuario los necesite o los visualice, reduciendo así el impacto en el rendimiento.
+1. **Contenido dinámico:** A medida que el usuario se desplaza por la página, como noticias o publicaciones en redes sociales
+1. **Elementos en páginas largas:** con mucho contenido,  a medida que el usuario se desplaza por la página.
 
 ## Configuración y personalización
 * Definición de los puntos de activación
@@ -29,16 +29,16 @@ _Atributos, métodos y eventos comúnmente utilizados:_
 **Atributos:**
 ***
 
-1.data-src: especificar la URL o ruta que se cargara perezosamente.
+**data-src:** especificar la URL o ruta que se cargara perezosamente.
 >  Ej: `data-src="imagen.jpg`
 
-2.data-srcset: proporciona una lista de imágenes de diferentes tamaños para la carga perezosa según la resolución de pantalla.
+**data-srcset:** proporciona una lista de imágenes de diferentes tamaños para la carga perezosa según la resolución de pantalla.
 >  Ej: `data-srcset="imagen_small.jpg 320w, imagen_medium.jpg 640w, imagen_large.jpg 1024w"`
 
-3.data-background-image: como fondo de un elemento, como un contenedor o una sección.
+**data-background-image:** como fondo de un elemento, como un contenedor o una sección.
 >  Ej: `data-background-image="imagen.jpg`
 
-4.data-placeholder: especificar una imagen en miniatura o un ícono de carga como marcador de posición hasta que se cargue la imagen final.
+**data-placeholder:** especificar una imagen en miniatura o un ícono de carga como marcador de posición hasta que se cargue la imagen final.
 >  Ej: `data-placeholder="placeholder.jpg`
 
 ***
