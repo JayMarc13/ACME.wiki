@@ -62,3 +62,15 @@ _Eventos del navegador:_
 - resize: Se dispara cuando cambia el tamaño de la ventana del navegador. Puede ser útil para volver a evaluar la visibilidad de los elementos.
 
 - DOMContentLoaded: Se dispara cuando el documento HTML ha sido completamente cargado y analizado.
+
+## Conceptos básicos
+Esta sección presenta el procedimiento básico para configurar una ruta con carga diferida. Para ver un ejemplo paso a paso, consulte la sección [de configuración paso a paso](https://angular.io/guide/lazy-loading-ngmodules#step-by-step) en esta página.
+
+Para cargar módulos Angular de forma diferida, use loadChildren(en lugar de component) en su AppRoutingModule routesconfiguración de la siguiente manera.
+
+![image](https://github.com/JayMarc13/ACME/assets/114600135/630d73f1-a9ec-428c-b6c7-ff89abae464c)
+
+agregue una ruta para el componente.
+
+![image](https://github.com/JayMarc13/ACME/assets/114600135/6373beb9-d19a-4fbf-bd66-72d99732f593)
+
