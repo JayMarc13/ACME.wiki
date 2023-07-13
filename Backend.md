@@ -33,7 +33,18 @@ El Entity Framework Core es un marco de trabajo de mapeo objeto-relacional (ORM)
 ## ¿Como se usa? 
 La biblioteca Microsoft.EntityFrameworkCore.Tools proporciona una serie de comandos de línea de comandos que se pueden ejecutar en una ventana de terminal o en el símbolo del sistema para realizar tareas comunes relacionadas con el Entity Framework Core.
 
-Estas herramientas permiten generar automáticamente el código necesario para crear o actualizar la estructura de la base de datos a partir de modelos de objetos, generar scripts SQL para crear la base de datos, aplicar migraciones para realizar cambios en la estructura de la base de datos y mucho más.
+Estas herramientas permiten generar automáticamente el código necesario para crear o actualizar la estructura de la base de datos a partir de modelos de objetos, generar scripts SQL para crear la base de datos, aplicar migraciones para realizar cambios en la estructura de la base de datos y mucho más. 
+
+## Instalación
+Para instalar Microsoft.EntityFrameworkCore.Tools en tu proyecto, puedes seguir los siguientes pasos:
+1. Abre tu proyecto en tu entorno de desarrollo (por ejemplo, Visual Studio).
+2. Asegúrate de tener una conexión a Internet estable.
+3. Abre el administrador de paquetes NuGet en tu proyecto. Puedes acceder a él haciendo clic derecho en el proyecto en el Explorador de soluciones y seleccionando "Administrar paquetes NuGet".
+4. En el administrador de paquetes NuGet, busca "Microsoft.EntityFrameworkCore.Tools" en la pestaña "Examinar".
+5. Encuentra el paquete "Microsoft.EntityFrameworkCore.Tools" en los resultados y haz clic en el botón "Instalar" para agregarlo a tu proyecto.
+
+Tambien puedes agregarlo desde la consola con este comando 
+> dotnet add package Microsoft.EntityFrameworkCore.Tools
 
 ## Microsoft.EntityFrameworkCore.SQLServer
 ## Microsoft.Data.SqlClient
