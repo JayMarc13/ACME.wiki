@@ -49,4 +49,6 @@ Este comando generará una nueva migración en tu proyecto, que contiene los cam
 Para aplicar migraciones:
 > dotnet ef database update
 
-Este comando aplicará las migraciones pendientes en la base de datos, actualizando su estructura para que coincida con los cambios definidos en las migraciones.
+Este comando aplicará las migraciones pendientes en la base de datos, actualizando su estructura para que coincida con los cambios definidos en las migraciones. 
+
+## 3.Creando la Conexión
