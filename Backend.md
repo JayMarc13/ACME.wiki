@@ -48,3 +48,20 @@ Tambien puedes agregarlo desde la consola con este comando
 
 
 # [Identity.ASP.NET](https://learn.microsoft.com/es-es/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio) 
+## ¿Qué es Identity.ASP.NET?
+Identity.ASP.NET es una biblioteca o framework de autenticación y autorización desarrollado por Microsoft para aplicaciones web ASP.NET. Proporciona una forma fácil de agregar características de autenticación y autorización a tu aplicación web, como registro de usuarios, inicio de sesión, administración de roles y permisos, y recuperación de contraseñas.
+
+## ¿Para qué sirve?
+Identity.ASP.NET te permite agregar funcionalidad de autenticación y autorización a tu aplicación web de una manera sencilla. Puedes utilizarlo para permitir que los usuarios se registren en tu sitio, inicien sesión y accedan a diferentes partes de la aplicación según sus roles y permisos.
+
+## ¿Cómo se usa?
+a) Agrega Identity.ASP.NET a tu proyecto: Puedes hacer esto al crear un nuevo proyecto ASP.NET y seleccionar la plantilla "Web Application" con autenticación individual. También puedes agregar Identity.ASP.NET a un proyecto existente instalando el paquete NuGet correspondiente.
+
+b) Configura Identity en tu aplicación: Después de agregar Identity.ASP.NET, deberás configurarla en tu archivo "Startup.cs". Esto incluye configurar la conexión a la base de datos, establecer las opciones de autenticación y autorización, y personalizar las características según tus necesidades.
+
+c) Utiliza las características de Identity en tu aplicación: Una vez que hayas configurado Identity, podrás utilizar las características proporcionadas por él. Por ejemplo, puedes usar las clases y métodos proporcionados para registrar nuevos usuarios, autenticar usuarios, gestionar roles y permisos, y realizar acciones relacionadas con la seguridad.
+
+## ¿Cómo instalar Identity.ASP.NET?
+a) Abre el administrador de paquetes NuGet en Visual Studio.
+b) Busca "Microsoft.AspNetCore.Identity" en el administrador de paquetes.
+c) Selecciona el paquete "Microsoft.AspNetCore.Identity" y haz clic en "Instalar" para agregarlo a tu proyecto.
