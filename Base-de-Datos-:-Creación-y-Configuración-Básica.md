@@ -34,4 +34,3 @@ public class Post
 >     public virtual Blog Blog { get; set; }
 }
 
-Notará que estamos haciendo que las dos propiedades de navegación (Blog.Posts y Post.Blog) sean virtuales. Esto habilita la característica de **Lazy Loading** de Entity Framework. La carga diferida significa que el contenido de estas propiedades se cargará automáticamente desde la base de datos cuando intente acceder a ellas.
