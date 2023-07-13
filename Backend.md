@@ -64,9 +64,12 @@ Ahora vamos a crear los modelos que nos permiten definir como serán los tipos d
 La clase la definiríamos en un archivo llamado Blog.cs por ejemplo y quedaría tal que así : 
 
 public class Blog
-{
-    public int BlogId { get; set; }
-    public string Name { get; set; }
 
-    public virtual List<Post> Posts { get; set; }
+{
+
+>     public int BlogId { get; set; }
+>     public string Name { get; set; }
+
+>     public virtual List<Post> Posts { get; set; }
+
 }
