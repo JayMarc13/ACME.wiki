@@ -59,3 +59,30 @@ Angular funciona mediante la creación, gestión y modificación de componentes 
 Cuando abrimos la carpeta de nuestro proyecto de angular podemos observar que nuestro indext.html no concuerda con lo que vemos en el código, esto se debe a que lo que carga el html es un componente "app-root" por default si no hemos cambiado nada que se encuentra dentro de la carpeta app 
 
 La base de Angular es modificar estos archivos para que el sitio web se vea y comporte como yo quiera 
+
+## Componentes
+En Angular, los componentes son la piedra angular de la construcción de aplicaciones. Son elementos reutilizables que encapsulan la lógica y la presentación de una parte específica de la interfaz de usuario. Aquí te explico cómo crear y modificar componentes en Angular de manera general:
+
+### Crear un nuevo componente:
+
+Abre una terminal en la ubicación de tu proyecto Angular.
+Utiliza el comando ng generate component nombre-componente para generar un nuevo componente. Esto creará una carpeta con el nombre del componente en el directorio de componentes de tu proyecto, junto con los archivos necesarios.
+
+### Estructura del componente:
+
+Dentro de la carpeta del componente, encontrarás un archivo .ts para el código TypeScript del componente, un archivo .html para la plantilla HTML del componente y un archivo .css para los estilos del componente.
+Abre el archivo .ts para editar la lógica del componente. Aquí puedes definir propiedades, métodos y lógica de negocio.
+Abre el archivo .html para editar la plantilla HTML del componente. Aquí defines la estructura y el diseño del componente utilizando etiquetas HTML y directivas de Angular.Abre el archivo .css para editar los estilos del componente. Aquí puedes definir reglas CSS para dar estilo al componente.
+
+### Usar un componente:
+Para utilizar un componente en otro componente o en la aplicación principal, debes importarlo. En el archivo .ts donde deseas utilizar el componente, agrega una importación al componente deseado.
+Luego, agrega el nombre del componente en la plantilla HTML donde deseas que se muestre. Puedes utilizar la etiqueta personalizada del componente como si fuera una etiqueta HTML estándar.
+
+### Modificar un componente existente:
+Para modificar un componente existente, simplemente abre los archivos .ts, .html y .css del componente y realiza los cambios necesarios.
+Puedes agregar propiedades, métodos, eventos, enlaces de datos y modificar la estructura, el diseño y los estilos del componente según tus necesidades.
+Compilar y ejecutar la aplicación:
+
+Una vez que hayas creado o modificado un componente, debes compilar y ejecutar la aplicación para ver los cambios en el navegador.
+En la terminal, utiliza el comando ng serve para compilar y ejecutar la aplicación Angular.
+Abre un navegador web y navega a la dirección http://localhost:4200 para ver la aplicación en tiempo real.
