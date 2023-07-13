@@ -52,3 +52,5 @@ Para aplicar migraciones:
 Este comando aplicará las migraciones pendientes en la base de datos, actualizando su estructura para que coincida con los cambios definidos en las migraciones. 
 
 ## 3.Creando la Conexión
+Si ya has creado los modelos de tu proyecto y has instalado Entity Framework Core, puedes seguir los siguientes pasos para utilizar la cadena de conexión y establecer la conexión con la base de datos:
+1.
