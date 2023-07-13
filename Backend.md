@@ -63,5 +63,7 @@ c) Utiliza las características de Identity en tu aplicación: Una vez que hayas
 
 ## ¿Cómo instalar Identity.ASP.NET?
 a) Abre el administrador de paquetes NuGet en Visual Studio.
+
 b) Busca "Microsoft.AspNetCore.Identity" en el administrador de paquetes.
+
 c) Selecciona el paquete "Microsoft.AspNetCore.Identity" y haz clic en "Instalar" para agregarlo a tu proyecto.
