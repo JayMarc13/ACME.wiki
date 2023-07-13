@@ -52,6 +52,44 @@ Para aplicar migraciones:
 Este comando aplicará las migraciones pendientes en la base de datos, actualizando su estructura para que coincida con los cambios definidos en las migraciones. 
 
 ## 3.Creando la Conexión
-Si ya has creado los modelos de tu proyecto y has instalado Entity Framework Core, puedes seguir los siguientes pasos para utilizar la cadena de conexión y establecer la conexión con la base de datos:
-1.
+Si ya has creado los modelos de tu proyecto y has instalado Entity Framework Core, para utilizar la cadena de conexión y establecer la conexión con la base de datos debes configurar el archivo "appsettings.json" y alli configurar la ruta de la base de Datos en tu equipo 
+{
+
+  "ConnectionStrings": {
+
+    "DefaultConnection": "Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=C:\\Users\\jay.paragas.ext\\Documents\\Proyectos\\ProyectoACME\\ACME-Backend\\ACME\\db\\acmeDataBase.mdf;Integrated Security=True"
+
+  },
+
+Esta es la ruta de la base de datos en la cual nos conectaremos con la base de datos, si se mueven los archivos de la base de datos hay que cambiar la ruta
+
+"Logging": {
+
+    "LogLevel": {
+
+      "Default": "Information",
+
+      "Microsoft.AspNetCore": "Warning"
+
+    }
+Esta sección define la configuración de registro de la aplicación. Establece el nivel de registro predeterminado como "Information" y el nivel de registro para los componentes de Microsoft.AspNetCore como "Warning". Esto afecta la cantidad de información que se registra durante la ejecución de la aplicación
+
+  "Jwt": {
+
+    "Key": "25E9768D-2D5D-4DAD-B338-8F497EDE5AF7",
+
+    "Issuer": "https://localhost:7152",
+
+    "Audience": "https://localhost:7152"
+
+  },
+
+Esta sección contiene la configuración relacionada con JSON Web Tokens (JWT), que se utiliza para la autenticación y autorización en la aplicación. Define la clave secreta ("Key") utilizada para firmar y verificar los tokens, así como el emisor ("Issuer") y la audiencia ("Audience") del token.
+
+  "AllowedHosts": "*"
+
+}
+
+Esta sección define los hosts permitidos para la aplicación. En este caso, el valor "*" indica que se permiten todos los hosts.
+
 ##Conectar con Angular (Enviorment)
