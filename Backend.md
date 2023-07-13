@@ -73,3 +73,17 @@ public class Blog
 >     public virtual List<Post> Posts { get; set; }
 
 }
+
+Tambien crearemos un modelo para los Post que se publican dentro de los Blogs en un archivo llamado Blogs.cs
+
+public class Post
+{
+>     public int PostId { get; set; }
+>     public string Title { get; set; }
+>     public string Content { get; set; }
+
+>     public int BlogId { get; set; }
+>     public virtual Blog Blog { get; set; }
+}
+
+Notará que estamos haciendo que las dos propiedades de navegación (Blog.Posts y Post.Blog) sean virtuales. Esto habilita la característica de **Lazy Loading** de Entity Framework. La carga diferida significa que el contenido de estas propiedades se cargará automáticamente desde la base de datos cuando intente acceder a ellas.
