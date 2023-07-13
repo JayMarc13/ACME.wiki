@@ -92,4 +92,41 @@ Esta sección contiene la configuración relacionada con JSON Web Tokens (JWT), 
 
 Esta sección define los hosts permitidos para la aplicación. En este caso, el valor "*" indica que se permiten todos los hosts.
 
-##Conectar con Angular (Enviorment)
+## Conectar con Angular (Enviorment)
+En Angular, puedes utilizar la configuración del entorno utilizando la funcionalidad de environment. Aquí te explico cómo puedes establecer una conexión en una aplicación de Angular utilizando environment.
+
+En la carpeta src/environments, encontrarás los archivos de configuración para diferentes entornos, como environment.ts y environment.prod.ts. El archivo environment.ts se utiliza para el entorno de desarrollo local y environment.prod.ts se utiliza para el entorno de producción. Puedes agregar más archivos de entorno según tus necesidades.
+
+Abre el archivo environment.ts y define una variable para la URL de la API o el backend que deseas utilizar. Por ejemplo:
+
+export const environment = {
+  production: false,
+  apiBaseUrl: 'http://localhost:3000' // Reemplaza con la URL de tu API
+};
+En tu servicio de Angular que necesita establecer la conexión, importa el environment y utiliza la propiedad apiBaseUrl. Por ejemplo:
+
+
+import { environment } from '../../environments/environment';
+import { HttpClient } from '@angular/common/http';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class BlogService {
+  private baseUrl = environment.apiBaseUrl;
+
+  constructor(private http: HttpClient) { }
+
+  // Resto de métodos del servicio
+}
+Ahora puedes utilizar this.baseUrl en tu servicio para construir las URL de la API y realizar las llamadas HTTP a tu backend. Por ejemplo:
+typescript
+Copy code
+getBlogs() {
+  return this.http.get(`${this.baseUrl}/blogs`);
+}
+De esta manera, utilizando la configuración de environment, puedes establecer la URL de conexión en función del entorno en el que se esté ejecutando la aplicación. Esto te permite cambiar fácilmente la URL de la API según el entorno de desarrollo o producción sin modificar el código de tu servicio.
+
+Recuerda actualizar la URL en cada archivo de configuración de entorno según corresponda.
+
+Espero que esta explicación te ayude a establecer una conexión en tu aplicación de Angular utilizando environment.
