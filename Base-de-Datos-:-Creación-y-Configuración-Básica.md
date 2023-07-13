@@ -34,7 +34,7 @@ public class Post
 >     public virtual Blog Blog { get; set; }
 }
 
-## Guardar cambios en los Modelos
+## 2.1 Guardar cambios en los Modelos
 Cuando realizas cambios en el modelo de datos, como agregar una nueva tabla o modificar una columna existente, necesitas reflejar esos cambios en la base de datos. Las migraciones te permiten generar scripts o ejecutar comandos para aplicar estos cambios en la base de datos sin perder los datos existentes.
 
 Las **migraciones** se crean utilizando el **Entity Framework Core** y pueden generar automáticamente los scripts SQL necesarios para aplicar los cambios en la base de datos. Estos cambios se almacenan en archivos de migración que contienen instrucciones para actualizar o revertir la estructura de la base de datos. 
