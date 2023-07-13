@@ -14,7 +14,7 @@ EF admite los siguientes métodos de desarrollo de modelos:
 * Codificar un modelo manualmente para que coincida con la base de datos.
 * Una vez creado un modelo, usar [Migraciones de EF](https://learn.microsoft.com/es-es/ef/core/managing-schemas/migrations/) para crear una base de datos a partir del modelo. Migraciones permite que la base de datos evolucione a medida que el modelo va cambiando.
 
-##Instalación  
+## Instalación  
 ### Pre-Requisitos
 * EF requiere el SDK de.NET más reciente. En tiempo de ejecución,  
 * Se recomienda la versión más reciente de Visual Studio.
